@@ -1,0 +1,34 @@
+{
+  "version": 4,
+  "assets": "https://yissok.github.io/chess-story-dist/releases/125767e30f982ba8a74994a76fc1bd1c8f524b00-53275198744-1",
+  "app": "chess-story",
+  "global": "__sveltekit_123azrq",
+  "start": "_app/immutable/entry/start.MS-0gjEv.js",
+  "appEntry": "_app/immutable/entry/app.CFWwQuqw.js",
+  "styles": [
+    "https://yissok.github.io/chess-story-dist/releases/125767e30f982ba8a74994a76fc1bd1c8f524b00-53275198744-1/_app/immutable/assets/CredentialBackup.Cbt22YpI.css",
+    "https://yissok.github.io/chess-story-dist/releases/125767e30f982ba8a74994a76fc1bd1c8f524b00-53275198744-1/_app/immutable/assets/0.B6dpNYtQ.css"
+  ],
+  "scripts": [],
+  "preloads": [
+    "https://yissok.github.io/chess-story-dist/releases/125767e30f982ba8a74994a76fc1bd1c8f524b00-53275198744-1/_app/immutable/entry/start.MS-0gjEv.js",
+    "https://yissok.github.io/chess-story-dist/releases/125767e30f982ba8a74994a76fc1bd1c8f524b00-53275198744-1/_app/immutable/chunks/DeR7uy9J.js",
+    "https://yissok.github.io/chess-story-dist/releases/125767e30f982ba8a74994a76fc1bd1c8f524b00-53275198744-1/_app/immutable/chunks/DrtEpjcj.js",
+    "https://yissok.github.io/chess-story-dist/releases/125767e30f982ba8a74994a76fc1bd1c8f524b00-53275198744-1/_app/immutable/chunks/-UyI9lYi.js",
+    "https://yissok.github.io/chess-story-dist/releases/125767e30f982ba8a74994a76fc1bd1c8f524b00-53275198744-1/_app/immutable/entry/app.CFWwQuqw.js",
+    "https://yissok.github.io/chess-story-dist/releases/125767e30f982ba8a74994a76fc1bd1c8f524b00-53275198744-1/_app/immutable/chunks/DbL5hMIX.js",
+    "https://yissok.github.io/chess-story-dist/releases/125767e30f982ba8a74994a76fc1bd1c8f524b00-53275198744-1/_app/immutable/chunks/DqIRTrmP.js",
+    "https://yissok.github.io/chess-story-dist/releases/125767e30f982ba8a74994a76fc1bd1c8f524b00-53275198744-1/_app/immutable/chunks/Bw4jB3uE.js",
+    "https://yissok.github.io/chess-story-dist/releases/125767e30f982ba8a74994a76fc1bd1c8f524b00-53275198744-1/_app/immutable/nodes/0.BAs6I8XK.js",
+    "https://yissok.github.io/chess-story-dist/releases/125767e30f982ba8a74994a76fc1bd1c8f524b00-53275198744-1/_app/immutable/chunks/DZ3vwhYH.js",
+    "https://yissok.github.io/chess-story-dist/releases/125767e30f982ba8a74994a76fc1bd1c8f524b00-53275198744-1/_app/immutable/chunks/yvrTrONk.js",
+    "https://yissok.github.io/chess-story-dist/releases/125767e30f982ba8a74994a76fc1bd1c8f524b00-53275198744-1/_app/immutable/chunks/Dox0TxqG.js",
+    "https://yissok.github.io/chess-story-dist/releases/125767e30f982ba8a74994a76fc1bd1c8f524b00-53275198744-1/_app/immutable/chunks/CdS_T1qK.js",
+    "https://yissok.github.io/chess-story-dist/releases/125767e30f982ba8a74994a76fc1bd1c8f524b00-53275198744-1/_app/immutable/chunks/BMUO4hOA.js"
+  ],
+  "social": {
+    "title": "Chess Story",
+    "description": "An interactive website created with Project Factory."
+  },
+  "viewport": "width=device-width, initial-scale=1, viewport-fit=cover"
+}
